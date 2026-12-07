@@ -1,0 +1,554 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass abnt
+\begin_preamble
+\usepackage {graphicx}
+\usepackage {longtable}
+\usepackage {indentfirst}
+\renewenvironment{center}{\par\centering}{\par}
+
+% Comentar linhas abaixo se não estiver usando pacote abntex
+% ou se o pacote ainda não foi instalado.
+% neste caso sugere-se usar citações no padrão apalike (lembra o da anbt).
+\usepackage[alf ,abnt-etal-cite=2 , abnt-year-extra-label=yes , abnt-etal-list=0]{abntcite}
+\usepackage {helvet}
+\renewcommand {\familydefault}{\sfdefault}
+
+
+\usepackage{color}
+\definecolor{azulclaro}{rgb}{0.6,1,1}%   rgb color model
+% Informa que vai usar o pacote listings, 
+% disponibilizado em /usr/share/texmf/doc/latex/styles/listings.dvi
+\usepackage{listings}
+\renewcommand{\lstlistingname}{Listagem}
+\end_preamble
+\options normaltoc, sumarioincompleto
+\use_default_options false
+\maintain_unincluded_children no
+\language brazilian
+\language_package default
+\inputencoding iso8859-1
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Título da Monografia - Dissertação - Tese"
+\pdf_author "Nome do Autor"
+\pdf_subject "Descrever assunto"
+\pdf_keywords "Copiar do resumo"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen true
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize a4
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 0
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Índice
+\shortcut idx
+\color #008000
+\end_index
+\paperwidth 210mm
+\paperheight 297mm
+\leftmargin 30mm
+\topmargin 25mm
+\rightmargin 20mm
+\bottommargin 20mm
+\secnumdepth 2
+\tocdepth 1
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle fancy
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Chapter
+Arquivos de Entrada do Caso Base
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lhead{Apêndice 
+\backslash
+thechapter:
+ Arquivos de Entrada do Caso Base}
+\backslash
+rhead{
+\backslash
+thepage}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Neste apêndice apresenta-se o arquivo de entrada do simulador referente ao caso base de injeção de água,
+ em 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoBaseDATA}
+\end_layout
+
+\end_inset
+
+.
+ A injeção ocorre exclusivamente por água,
+ porém as configurações associadas ao solvente (CO₂) foram mantidas no arquivo para padronização do modelo e para utilização nos demais cenários,
+ como os casos WAG,
+ nos quais há alternância entre água e CO₂.
+ Os parâmetros,
+ tabelas e keywords relacionados ao solvente estão identificados e comentados ao longo do arquivo.
+\end_layout
+
+\begin_layout Standard
+No Caso 1,
+ esses elementos não produzem efeito sobre a simulação,
+ uma vez que o poço injetor de solvente permanece fechado durante todo o período simulado.
+ Dessa forma,
+ não ocorre injeção de CO₂ nem processos miscíveis no reservatório.
+ A mesma estrutura de arquivo foi empregada em todos os cenários analisados,
+ com alterações apenas nos parâmetros específicos que diferem cada caso.
+\end_layout
+
+\begin_layout Standard
+O arquivo responsável pelo controle do tempo das injeções dos casos contínuos e do caso simultâneo ao longo de um ano está detalhado em 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoBaseINC}
+\end_layout
+
+\end_inset
+
+.
+ Já os arquivos referentes aos casos de WAG 1:1,
+ 2:1 e 1:2,
+ respectivamente,
+ estão descritos em 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoWAG11INC}
+\end_layout
+
+\end_inset
+
+,
+ 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoWAG21INC}
+\end_layout
+
+\end_inset
+
+ e 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+ref{CasoWAG12INC}
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+O comando a seguir inclui uma listagem externa:
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+lstset{language=C++} Indica que o arquivo a ser incluído um código em C++
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+lstinputlisting[ caption={Arquivo de cabeçalho da classe.} Aqui temos,
+ dentro de {} o título que irá aparecer em cima da listagem
+\end_layout
+
+\begin_layout Plain Layout
+,
+ label={CAplicacao-h},
+ Aqui estamos dando um apelido(um rótulo,
+ uma legenda) para esta listagem
+\end_layout
+
+\begin_layout Plain Layout
+extendedchars=true,
+ Aqui informamos que o código pode ter caracteres extendidos
+\end_layout
+
+\begin_layout Plain Layout
+breaklines=true,
+ Aqui pedimos para cortar automaticamente as linhas muito grandes,
+ movendo para linha inferior
+\end_layout
+
+\begin_layout Plain Layout
+basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] Aqui estamos definindo o tamanho da letra as opções são (http://faculty.uoit.ca/bohun/latex/fonts.html):
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+tiny 5 5 note que tyne equivale aproximadamente a uma letra com fonte 5
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+scriptsize 7 7
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+footnotesize 8 8
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+small 9 9
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+normalsize 10 10
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+large 12 12
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+Large 14 14.40
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+LARGE 18 17.28
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+huge 20 20.74
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+Huge 24 24.88
+\end_layout
+
+\begin_layout Plain Layout
+{../listagens/CAplicacao.h} Finalmente aqui estamos informando o caminho e o nome do arquivo que será incluido.
+ Prefira sempre caminhos relativos (ex:
+ ../listagens/CAplicacao.h) no lugar de caminhos fixos (ex:
+ C:
+\backslash
+Aplicacoes
+\backslash
+MeusProgramas
+\backslash
+listagens
+\backslash
+CAplicacao.h).
+ Para indicar diretórios use / no GNU/Linux e 
+\backslash
+ no windows.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lstset{language=,
+ extendedchars=true,
+ breaklines=true,
+ basicstyle=
+\backslash
+footnotesize
+\backslash
+tt} 
+\backslash
+lstinputlisting[ caption={Arquivo TCC
+\backslash
+_CASE1.DATA scorrespondente ao caso base da Simulação da Injeção Contínua de Água.},
+ label={CasoBaseDATA},extendedchars=true,breaklines=true,basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE1.DATA}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lstset{language=,
+ extendedchars=true,
+ breaklines=true,
+ basicstyle=
+\backslash
+footnotesize
+\backslash
+tt} 
+\backslash
+lstinputlisting[ caption={Arquivo TCC
+\backslash
+_CASES
+\backslash
+_1
+\backslash
+_2
+\backslash
+_6
+\backslash
+_ONEYEAR.INC responsável pelo controle do tempo das injeções dos casos contínuos de injeção de água e gás,
+ e simultâneo ao longo de um ano.},
+ label={CasoBaseINC},extendedchars=true,breaklines=true,basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASES_1_2_6_ONEYEAR.INC}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lstset{language=,
+ extendedchars=true,
+ breaklines=true,
+ basicstyle=
+\backslash
+footnotesize
+\backslash
+tt} 
+\backslash
+lstinputlisting[ caption={Arquivo TCC
+\backslash
+_CASE3
+\backslash
+_3x3meses
+\backslash
+_ONEYEAR.INC responsável pelo controle do tempo das injeções WAG 1:1 ao longo de um ano.},
+ label={CasoWAG11INC},extendedchars=true,breaklines=true,basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE3_3x3meses_ONEYEAR.INC}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lstset{language=,
+ extendedchars=true,
+ breaklines=true,
+ basicstyle=
+\backslash
+footnotesize
+\backslash
+tt} 
+\backslash
+lstinputlisting[ caption={Arquivo TCC
+\backslash
+_CASE4
+\backslash
+_2x1meses
+\backslash
+_ONEYEAR.INC responsável pelo controle do tempo das injeções WAG 1:2 ao longo de um ano.},
+ label={CasoWAG21INC},extendedchars=true,breaklines=true,basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE4_2x1meses_ONEYEAR.INC}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lstset{language=,
+ extendedchars=true,
+ breaklines=true,
+ basicstyle=
+\backslash
+footnotesize
+\backslash
+tt} 
+\backslash
+lstinputlisting[ caption={Arquivo TCC
+\backslash
+_CASE5
+\backslash
+_1x2meses
+\backslash
+_ONEYEAR.INC responsável pelo controle do tempo das injeções WAG 2:1 ao longo de um ano.},
+ label={CasoWAG12INC},extendedchars=true,breaklines=true,basicstyle=
+\backslash
+footnotesize
+\backslash
+tt] {../08-Resultados-DocumentoFinal-IC-MSC-DSC-abntex1/TCC_CASE5_1x2meses_ONEYEAR.INC}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

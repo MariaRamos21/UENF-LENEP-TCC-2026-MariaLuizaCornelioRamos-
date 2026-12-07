@@ -1,0 +1,459 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass abnt
+\begin_preamble
+\usepackage {graphicx}
+\usepackage {longtable}
+\usepackage {indentfirst}
+\renewenvironment{center}{\par\centering}{\par}
+
+% Comentar linhas abaixo se não estiver usando pacote abntex
+% ou se o pacote ainda não foi instalado.
+% neste caso sugere-se usar citações no padrão apalike (lembra o da anbt).
+\usepackage[alf ,abnt-etal-cite=2 , abnt-year-extra-label=yes , abnt-etal-list=0]{abntcite}
+\usepackage {helvet}
+\renewcommand {\familydefault}{\sfdefault}
+\end_preamble
+\options normaltoc, sumarioincompleto
+\use_default_options false
+\maintain_unincluded_children no
+\language brazilian
+\language_package default
+\inputencoding iso8859-1
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 12
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Título da Monografia - Dissertação - Tese"
+\pdf_author "Nome do Autor"
+\pdf_subject "Descrever assunto"
+\pdf_keywords "Copiar do resumo"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen true
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize a4
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 0
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Índice
+\shortcut idx
+\color #008000
+\end_index
+\paperwidth 210mm
+\paperheight 297mm
+\leftmargin 30mm
+\topmargin 25mm
+\rightmargin 20mm
+\bottommargin 20mm
+\secnumdepth 2
+\tocdepth 1
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle fancy
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+
+\emph on
+Simulação Numérica de Processos de Recuperação Avançada e Armazenamento Geológico de
+\shape italic
+ 
+\emph default
+CO₂
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\series bold
+\shape italic
+\size huge
+\begin_inset VSpace 8mm*
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\series bold
+\shape italic
+\size huge
+Resumo
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Resumo
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\series bold
+\shape italic
+\size huge
+\begin_inset VSpace 6mm*
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lhead{Resumo}
+\backslash
+thispagestyle{plain}
+\backslash
+addcontentsline{toc}{chapter}{Resumo}
+\end_layout
+
+\end_inset
+
+
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+Este trabalho objetiva,
+ através da análise de imagens de rochas reservatório de petróleo,
+ estudar,
+ simular e determinar as propriedades petrofísicas que descrevem o escoamento multifásico no meio poroso.
+ Tais informações descrevem a interação dinâmica entre os fluidos e o meio poroso,
+ sendo então imprescindíveis para a compreensão do comportamento de produção dos reservatórios.
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+A presente pesquisa analisa,
+ por meio de simulação numérica,
+ a injeção de dióxido de carbono (CO₂) em reservatórios de petróleo,
+ com o objetivo de aumentar a recuperação de óleo e promover o armazenamento geológico de carbono,
+ contribuindo para a redução da pegada de carbono da indústria de óleo e gás.
+ Essa abordagem torna-se relevante diante da intensificação do aquecimento global causada pelas emissões de gases de efeito estufa,
+ especialmente CO₂,
+ associada à crescente demanda por petróleo e ao declínio produtivo de reservatórios maduros.
+ Devido à elevada miscibilidade do CO₂ com o óleo,
+ a integração entre captura,
+ utilização e armazenamento de carbono (CCUS) e recuperação avançada de petróleo apresenta potencial para atender simultaneamente a objetivos econômicos e ambientais.
+ Neste trabalho,
+ foram realizadas simulações numéricas utilizando o software livre OPM Flow e o modelo black-oil.
+ O modelo foi construído com base em dados da literatura para representar um reservatório hipotético simplificado de óleo subsaturado,
+ inspirado em características típicas dos reservatórios do pré-sal e elevado teor de CO₂.
+ Os efeitos de miscibilidade foram representados pela injeção de CO₂ supercrítico associada ao modelo de Todd-Longstaff.
+ Foram avaliados oito cenários após 10 e 30 anos de produção,
+ incluindo recuperação secundária por injeção contínua de água e diferentes estratégias de injeção de CO₂:
+ contínua,
+ simultânea e alternada com diferentes razões água-gás (WAG),
+ além de distintas configurações de completação dos poços.
+ Os critérios de comparação adotados foram o fator de recuperação (FR),
+ o volume total de CO₂ solvente retido e a eficiência de armazenamento,
+ calculados considerando apenas o CO₂ injetado e produzido como solvente,
+ e a razão produção/solvente injetado.
+ Nas condições do modelo em estudo,
+ os resultados indicaram que a injeção contínua de CO₂ apresentou os menores desempenhos nos parâmetros avaliados.
+ Por outro lado,
+ os cenários WAG 1:1 e de injeção simultânea apresentaram melhor equilíbrio entre recuperação de óleo e armazenamento do carbono injetado,
+ corroborando resultados reportados por Dai et al.
+ (2014).
+ Nos primeiros 10 anos,
+ o aumento da fração de água esteve associado ao aumento do fator de recuperação,
+ sendo a injeção contínua de água a estratégia mais eficiente.
+ Entretanto,
+ após 30 anos,
+ esse cenário passou a apresentar o menor FR,
+ enquanto o esquema WAG 2:1 alcançou o melhor desempenho.
+ Em relação ao armazenamento do solvente,
+ observou-se que o aumento da fração de gás injetado resultou em maiores volumes retidos.
+ Os resultados também evidenciaram uma relação inversa entre retenção e eficiência de armazenamento,
+ com maiores retenções associadas a menores eficiências.
+ A análise das completações indicou que a injeção de gás nas camadas inferiores e de água nas superiores favoreceu o aumento da produção de óleo e a redução da produção de gás,
+ em concordância com Agarwal et al.
+ (2017).
+ Quanto à razão produção/solvente,
+ verificou-se que os cenários WAG 1:1 e simultâneo apresentaram desempenho equivalente quando submetidos ao mesmo volume de fluido injetado.
+ Além disso,
+ observou-se redução dessa razão com o aumento do tempo de injeção.
+ Embora tenha sido utilizada uma formulação simplificada,
+ o estudo permitiu comparar diferentes estratégias operacionais e demonstrou que técnicas de recuperação avançada podem ser integradas ao armazenamento geológico de carbono,
+ contribuindo para a mitigação das emissões de gases de efeito estufa.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+\size large
+Palavras chave:
+ 
+\series default
+\size default
+[recuperação avançada de petróleo,
+ armazenamento geológico de carbono,
+ simulação numérica,
+ OPM Flow,
+ modelo miscível de Todd-Longstaff].
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage pagebreak
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Numerical Simulation of Enhanced Oil Recovery and Geological Storage of CO₂
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\series bold
+\shape italic
+\size huge
+\begin_inset VSpace 8mm*
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\series bold
+\shape italic
+\size huge
+Abstract
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Abstract
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\series bold
+\shape italic
+\size huge
+\begin_inset VSpace 6mm*
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+lhead{Abstract}
+\backslash
+thispagestyle{plain}
+\backslash
+addcontentsline{toc}{chapter}{Abstract}
+\end_layout
+
+\end_inset
+
+
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+This work aims,
+ through image analysis of oil reservoir rocks,
+ study,
+ simulate and determine the petrophysical properties that describe the multiphase flow in porous medium.
+ Such information describes the dynamic interaction between the fluid and the porous media,
+ is essential to understanding the behavior of reservoirs producing.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This study analyzes,
+ through numerical simulation,
+ the injection of carbon dioxide (CO₂) into oil reservoirs to enhance oil recovery and promote geological carbon storage,
+ contributing to the reduction of the oil and gas industry's carbon footprint.
+ This approach is relevant in the context of intensified global warming caused by greenhouse gas emissions,
+ particularly CO₂,
+ combined with increasing oil demand and the production decline of mature reservoirs.
+ Due to the high miscibility of CO₂ with oil,
+ the integration of carbon capture,
+ utilization,
+ and storage (CCUS) and enhanced oil recovery has the potential to simultaneously achieve economic and environmental objectives.
+ In this work,
+ numerical simulations were performed using the open-source software OPM Flow and the black-oil model.
+ The model was built based on literature data to represent a simplified hypothetical undersaturated oil reservoir inspired by typical pre-salt reservoir characteristics and high CO₂ content.
+ Miscibility effects were represented through supercritical CO₂ injection coupled with the Todd-Longstaff model.
+ Eight scenarios were evaluated after 10 and 30 years of production,
+ including secondary recovery by continuous water injection and different CO₂ injection strategies:
+ continuous,
+ simultaneous,
+ and alternating water-alternating-gas (WAG) schemes with different water-gas ratios,
+ as well as distinct well completion configurations.
+ The comparison criteria adopted were recovery factor (RF),
+ total retained solvent CO₂ volume and storage efficiency,
+ calculated considering only the CO₂ injected and produced as solvent,
+ and the production-to-injected-solvent ratio.
+ Under the conditions of the model studied,
+ the results indicated that continuous CO₂ injection showed the lowest performance for the evaluated parameters.
+ In contrast,
+ the WAG 1:1 and simultaneous injection scenarios achieved a better balance between oil recovery and storage of the injected carbon,
+ corroborating results reported by Dai et al.
+ (2014).
+ During the first 10 years,
+ increasing the water fraction was associated with higher recovery factors,
+ with continuous water injection being the most efficient strategy.
+ However,
+ after 30 years,
+ this scenario showed the lowest RF,
+ while the WAG 2:1 scheme achieved the best performance.
+ Regarding solvent storage,
+ increasing the injected gas fraction resulted in greater retained volumes.
+ The results also revealed an inverse relationship between retention and storage efficiency,
+ with higher retention associated with lower efficiencies.
+ Completion analysis indicated that gas injection in the lower layers and water injection in the upper layers favored increased oil production and reduced gas production,
+ in agreement with Agarwal et al.
+ (2017).
+ Concerning the production-to-solvent ratio,
+ the WAG 1:1 and simultaneous scenarios showed equivalent performance when subjected to the same injected fluid volume.
+ In addition,
+ this ratio decreased with increasing injection time.
+ Although a simplified formulation was adopted,
+ the study enabled the comparison of different operational strategies and demonstrated that enhanced recovery techniques can be integrated with geological carbon storage,
+ contributing to the mitigation of greenhouse gas emissions.
+\begin_inset Newline newline
+\end_inset
+
+
+\series bold
+\size large
+Keywords:
+ 
+\series default
+\size default
+[enhanced oil recovery,
+ geological carbon storage,
+ numerical simulation,
+ OPM Flow,
+ Todd-Longstaff miscible model].
+\end_layout
+
+\end_body
+\end_document

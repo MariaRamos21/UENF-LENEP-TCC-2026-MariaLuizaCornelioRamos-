@@ -1,0 +1,899 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass abnt
+\options normaltoc, sumarioincompleto
+\use_default_options false
+\maintain_unincluded_children no
+\language brazilian
+\language_package default
+\inputencoding iso8859-1
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 12
+\spacing onehalf
+\use_hyperref true
+\pdf_title "Título da Monografia - Dissertação - Tese"
+\pdf_author "Nome do Autor"
+\pdf_subject "Descrever assunto"
+\pdf_keywords "Copiar do resumo"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen true
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks false
+\pdf_backref page
+\pdf_pdfusetitle true
+\papersize a4
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 0
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Índice
+\shortcut idx
+\color #008000
+\end_index
+\paperwidth 210mm
+\paperheight 297mm
+\leftmargin 30mm
+\topmargin 25mm
+\rightmargin 20mm
+\bottommargin 20mm
+\secnumdepth 2
+\tocdepth 1
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle headings
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Capa
+\end_layout
+
+\end_inset
+
+
+\size large
+SIMULAÇÃO NUMÉRICA DE PROCESSOS DE RECUPERAÇÃO AVANÇADA E ARMAZENAMENTO GEOLÓGICO DE 
+\color black
+CO₂
+\color inherit
+
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+O título deve ser o mais claro possível,
+ não deixando dúvidas sobre o assunto em questão.
+ O uso de vírgula ou dois pontos pode deixar o título com mais impacto.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 4cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MARIA LUIZA CORNELIO RAMOS
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 5cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+UNIVERSIDADE ESTADUAL DO NORTE FLUMINENSE
+\begin_inset Newline newline
+\end_inset
+
+LABORATÓRIO DE ENGENHARIA E EXPLORAÇÃO DE PETRÓLEO
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 6cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MACAÉ - RJ
+\begin_inset Newline newline
+\end_inset
+
+NOVEMBRO - 2026
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\begin_inset Separator latexpar
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Página de rosto
+\end_layout
+
+\end_inset
+
+
+\size large
+SIMULAÇÃO NUMÉRICA DE PROCESSOS DE RECUPERAÇÃO AVANÇADA E ARMAZENAMENTO GEOLÓGICO DE 
+\color black
+CO₂
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MARIA LUIZA CORNELIO RAMOS
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align right
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "50text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align block
+Monografia apresentada ao Centro de Ciências e Tecnologia da Universidade Estadual do Norte Fluminense,
+ como parte das exigências para obtenção do título de Engenheiro de Exploração e Produção de Petróleo.
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+manter esta linha apenas nas monografias
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+Orientador:
+ Prof.
+ Carlos Enrique Pico Ortiz,
+ Ph.D.
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 3cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MACAÉ - RJ
+\begin_inset Newline newline
+\end_inset
+
+NOVEMBRO - 2026
+\begin_inset Newline newline
+\end_inset
+
+
+\size default
+
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+noindent
+\end_layout
+
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="1" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<column alignment="center" valignment="top">
+<row>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename ../imagens/logomarcas/logoANP_h_fundobranco_cor.jpg
+	width 25text%
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename ../imagens/logomarcas/logo_finep_novo.jpg
+	width 25text%
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Graphics
+	filename ../imagens/logomarcas/logo-mct.jpg
+	width 50text%
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align right
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+Página de aprovação
+\end_layout
+
+\end_inset
+
+
+\size large
+SIMULAÇÃO NUMÉRICA DE PROCESSOS DE RECUPERAÇÃO AVANÇADA E ARMAZENAMENTO GEOLÓGICO DE 
+\color black
+CO₂
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 1.5cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\size large
+MARIA LUIZA CORNELIO RAMOS
+\size default
+
+\begin_inset VSpace 1.5cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align right
+\begin_inset Box Frameless
+position "t"
+hor_pos "c"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "50text%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+\align block
+Monografia apresentada ao Centro de Ciências e Tecnologia da Universidade Estadual do Norte Fluminense,
+ como parte das exigências para obtenção do título de Engenheiro de Exploração e Produção de Petróleo.
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+manter esta linha apenas nas monografias
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 1cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\noindent
+\align left
+Aprovada em 19 de Novembro de 2026.
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+Comissão Examinadora:
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\noindent
+\align left
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100line%"
+height "1pt"
+
+\end_inset
+
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1,5
+\backslash
+baselineskip}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\paragraph_spacing single
+\noindent
+\align left
+Prof.
+ Adolfo Puime Pires (D.Sc,
+ Engenharia) - LENEP/CCT/UENF
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\paragraph_spacing single
+\noindent
+\align left
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100line%"
+height "1pt"
+
+\end_inset
+
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1,5
+\backslash
+baselineskip}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\paragraph_spacing single
+\noindent
+\align left
+Prof.
+ Carlos Enrique Pico Ortiz (Ph.D,
+ Engenharia) - LENEP/CCT/UENF - (Orientador)
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\paragraph_spacing single
+\noindent
+\align left
+\begin_inset CommandInset line
+LatexCommand rule
+offset "0.5ex"
+width "100line%"
+height "1pt"
+
+\end_inset
+
+
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+vspace{-1,5
+\backslash
+baselineskip}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\noindent
+\align left
+Prof.
+ Fernando Sérgio de Moraes (Ph.D,
+ Geofísica) - LENEP/CCT/UENF
+\end_layout
+
+\begin_layout Standard
+\align right
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space ~
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 21.5cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align right
+À minha família que me permitiu chegar até aqui.
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+dedicação
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align right
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\series bold
+\shape italic
+\size huge
+\begin_inset VSpace 8mm*
+\end_inset
+
+Agradecimentos
+\begin_inset Index idx
+range none
+pageformat default
+status open
+
+\begin_layout Plain Layout
+Agradecimentos
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Ao meu pai,
+ Eduardo,
+ que tantas vezes precisou estar longe de casa para garantir o melhor para nossa família,
+ mas que,
+ mesmo assim,
+ sempre foi o pai mais presente que eu poderia ter.
+ Nesta etapa final,
+ foi minha força e meu apoio,
+ mostrando que a conquista da formatura não exigia pressão,
+ e sim calma e confiança.
+ Com sua serenidade,
+ ensinou-me que o desespero apenas atrapalha o caminho e que respirar é parte essencial do processo.
+\end_layout
+
+\begin_layout Standard
+À minha mãe,
+ Deborah,
+ educadora por vocação e,
+ em casa,
+ por amor,
+ que sempre me mostrou que a vida não segue uma linha reta e que,
+ a qualquer momento,
+ podemos redefinir nossa rota para alcançar o melhor de nós mesmos.
+ Com ela aprendi resiliência e persistência,
+ descobri como enfrentar as batalhas da vida com coragem e serenidade,
+ e compreendi que,
+ em casa,
+ sempre encontrarei um porto seguro ao qual retornar quando as coisas não saírem como esperado.
+\end_layout
+
+\begin_layout Standard
+À minha irmã,
+ Ana Clara,
+ companheira inseparável desde a infância,
+ parceira na faculdade e agora também na engenharia.
+ Com ela aprendi o verdadeiro significado da irmandade:
+ não importa a distância ou as circunstâncias,
+ sempre teremos uma à outra.
+ Mesmo longe,
+ seguimos cuidando e incentivando mutuamente,
+ fortalecendo nossa caminhada.
+ Ana é minha maior fã,
+ torcendo por mim em cada etapa da vida,
+ e eu estarei sempre na primeira fileira,
+ aplaudindo cada conquista dela.
+\end_layout
+
+\begin_layout Standard
+À minha bisavó,
+ Marlene Menezes,
+ que sonhava em ver suas bisnetas se formando em engenharia.
+ O tempo não permitiu que parte desse sonho se realizasse,
+ mas sigo finalizando a outra parte por ela,
+ levando em meu coração sua inspiração e o desejo de honrar sua memória.
+\end_layout
+
+\begin_layout Standard
+Ao meu namorado,
+ Pedro Pugian,
+ que acompanhou de perto todas as emoções que surgiram ao longo da elaboração deste trabalho.
+ Foi ele quem me acalmou nos momentos de nervosismo,
+ me ofereceu abrigo quando as coisas não saíam como planejado e me incentivou a seguir em frente.
+ Companheiro de vida,
+ esteve comigo tanto na árdua estrada acadêmica quanto na rotina nada monótona do dia a dia,
+ e também nos momentos de lazer,
+ sempre presente e compartilhando cada etapa dessa jornada,
+ com o máximo de amor e carinho.
+\end_layout
+
+\begin_layout Standard
+Aos meus amigos que a faculdade transformou em companheiros de vida:
+ Bruno Cantergiani,
+ Daniel Abreu,
+ Giulia Rios e Rafaela Coelho.
+ Agradeço por terem trazido a alegria e a leveza que os períodos iniciais tanto precisavam.
+ Foram inúmeras risadas no bandejão,
+ momentos que marcaram nossa caminhada acadêmica e que hoje se estendem para além da universidade,
+ estando presentes nos meus dias de lazer e nas minhas conquistas.
+\end_layout
+
+\begin_layout Standard
+Às minhas amigas Abigail Ribeiro,
+ Dâmaris Machado e Letícia Gomes,
+ minhas companheiras na engenharia de petróleo,
+ agradeço por cada momento compartilhado.
+ Juntas dividimos lágrimas e risadas,
+ enfrentamos desafios,
+ celebramos conquistas acadêmicas e construímos memórias que vão muito além da sala de aula.
+ A parceria e a amizade que nasceu dessa caminhada certamente permanecerão para toda a vida,
+ fortalecendo cada nova etapa que virá.
+\end_layout
+
+\begin_layout Standard
+Aos meus guias espirituais,
+ que me concederam força e persistência e,
+ acima de tudo,
+ a fé necessária para acreditar no processo e seguir em frente.
+ Com eles aprendi a confiar em minha própria capacidade e a reconhecer que cada escolha diária pode me conduzir a caminhos de crescimento e realização.
+\end_layout
+
+\begin_layout Standard
+Ao meu orientador e aos membros da banca,
+ agradeço por terem possibilitado a conclusão deste trabalho dentro do tempo necessário,
+ oferecendo apoio e compreensão ao longo do processo.
+ Estendo também minha gratidão aos professores e funcionários do LENEP/CCT/UENF,
+ que contribuíram para que minha graduação fosse completa,
+ enriquecedora e de qualidade,
+ tornando essa experiência acadêmica ainda mais significativa.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space ~
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset VSpace 21cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\emph on
+“Quem falou que eu ando só?
+ Tenho em mim mais de muitos.
+ Sou uma mas não sou só.”
+\end_layout
+
+\begin_layout Standard
+\align right
+
+\emph on
+Sued Nunes,
+ Povoada,
+ 2021.
+\end_layout
+
+\end_body
+\end_document
